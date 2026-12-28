@@ -1,0 +1,13 @@
+# NetBeans private files
+nbproject/private/
+
+# Backup files
+*.save
+*~
+
+# Build output
+build/
+dist/
+
+#Compiled Java files
+*.class
